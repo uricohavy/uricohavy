@@ -7,6 +7,17 @@
 - 🎯 I value clarity, speed, and systems that don’t need hand-holding.
 
 ## Current Work
+### **Personal Finance OS (early build)**
+A stripped-down financial control surface:  
+one place to see everything you own and trade without noise.
+
+- Unified net-worth dashboard (manual + linked accounts)  
+- Clean, neutral UI — no budgets, no moralizing  
+- Built to integrate direct brokerage execution (Alpaca)  
+- Focused on correctness, reliability, and clarity  
+
+**Stack:** Spring Boot, PostgreSQL, Next.js, event-driven backend  
+**Status:** Private, foundational build phase
 ### **Live Index List (WIP)**
 A fast, searchable dashboard for major stock indexes.  
 - **Features coming:** real-time index prices, sparkline graphs, alerts, “Notify Me” subscriptions.  
